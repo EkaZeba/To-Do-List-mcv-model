@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>To-Do List</h1>
+            <p class="app-description">For efficient task organization and management</p>
+        </header>
+        
+        <section class="add-task-section">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Enter a new task...">
+                <button id="addTaskBtn">Add Task</button>
+            </div>
+        </section>
+        
+        <section class="tasks-container">
+            <div class="task-column" id="pendingTasksColumn">
+                <h2>Pending Tasks</h2>
+                <ul id="pendingTasks" class="task-list">
+                    
+                </ul>
+            </div>
+            
+            <div class="task-column" id="completedTasksColumn">
+                <h2>Completed Tasks</h2>
+                <ul id="completedTasks" class="task-list">
+                    
+                </ul>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Simple To-Do App &copy; 2025 | By Jerome</p>
+        </footer>
+    </div>
+
+    <script src="model.js"></script>
+    <script src="view.js"></script>
+    <script src="controller.js"></script>
+</body>
+</html>
